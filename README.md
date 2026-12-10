@@ -179,10 +179,6 @@ The output of each run is structured as follows;
 
 See `tests/manual-tests/README.md` for some example commands.
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
