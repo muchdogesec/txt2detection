@@ -239,7 +239,7 @@ pydantic-core==2.41.5
     # via pydantic
 pyjwt==2.13.0
     # via python-arango
-python-arango==8.3.0 ; python_version >= "3.8"
+python-arango==8.3.4 ; python_version >= "3.8"
     # via
     #   txt2detection
     #   txt2detection (pyproject.toml)
